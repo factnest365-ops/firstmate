@@ -1,0 +1,385 @@
+{
+  "schema": "fm-fleet-snapshot.v1",
+  "generated": "2026-12-12T09:24:18Z",
+  "fm_home": "{run-worktree}/.live-validation-perf-redesign/home",
+  "roots": {
+    "fm_root": "{run-worktree}",
+    "state": "{run-worktree}/.live-validation-perf-redesign/home/state",
+    "data": "{run-worktree}/.live-validation-perf-redesign/home/data",
+    "config": "{run-worktree}/.live-validation-perf-redesign/home/config",
+    "projects": "{run-worktree}/.live-validation-perf-redesign/home/projects"
+  },
+  "backlog": {
+    "path": "{run-worktree}/.live-validation-perf-redesign/home/data/backlog.md",
+    "present": true,
+    "records": [
+      {
+        "reported": null,
+        "body_lines": [],
+        "pr_url": null,
+        "blocked_by": null,
+        "local_note": null,
+        "hold_reason": null,
+        "hold_set": null,
+        "since": "2026-12-12",
+        "hold_kind": null,
+        "hold_bucket": null,
+        "state": "in_flight",
+        "checked": false,
+        "title": "Synthetic task",
+        "current_role": "worker",
+        "unresolved_blocker_ids": [],
+        "report_path": null,
+        "body_excerpt": null,
+        "captain_actionable": false,
+        "hold_age_days": 0,
+        "merged": null,
+        "id": "task-1",
+        "done": null,
+        "priority": null,
+        "links": [],
+        "kind": "ship",
+        "blocked_reason": null,
+        "requires_child_metadata": true,
+        "raw": "- [ ] task-1 - Synthetic task (repo: synthetic-1) (kind: ship) (since 2026-12-12)",
+        "completion": {
+          "date": null,
+          "verb": null
+        },
+        "structured": true,
+        "order": 1,
+        "blocked_by_ids": [],
+        "hold_until": null,
+        "repo": "synthetic-1"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "task-1",
+      "kind": "ship",
+      "harness": "codex",
+      "mode": "",
+      "yolo": "",
+      "branch": "phase1-1",
+      "project": "synthetic-1",
+      "spawn_gen": null,
+      "backend": "tmux",
+      "remote": null,
+      "paths": {
+        "meta": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/state/task-1.meta",
+          "present": true
+        },
+        "status_log": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/state/task-1.status",
+          "present": false,
+          "kind": "event_history",
+          "last_event": {
+            "state": "",
+            "note": "",
+            "raw": "",
+            "age_seconds": null
+          }
+        },
+        "worktree": {
+          "path": null,
+          "present": false
+        },
+        "home": {
+          "path": null,
+          "present": false
+        },
+        "report": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/data/task-1/report.md",
+          "present": false
+        }
+      },
+      "secondmate_projects": [],
+      "current_state": {
+        "state": "unknown",
+        "source": "none",
+        "detail": "worktree gone (torn down?)",
+        "raw": "state: unknown · source: none · worktree gone (torn down?)",
+        "observed_at": "2026-12-12T09:24:18Z",
+        "freshness": "fresh"
+      },
+      "endpoint": {
+        "target": "firstmate:fm-live-1",
+        "exists": true,
+        "agent_alive": "not_checked",
+        "status": "unknown",
+        "observed_at": "2026-12-12T09:24:18Z",
+        "freshness": "fresh"
+      },
+      "pr": {
+        "url": null,
+        "source": "absent",
+        "head": null
+      },
+      "hints": {
+        "pending_decision": false,
+        "blocked_event": false,
+        "open_decisions": [],
+        "scout_report_present": false,
+        "last_event_text": ""
+      },
+      "actions": {
+        "watch": "bin/fm-peek.sh fm-task-1",
+        "steer": "bin/fm-send.sh fm-task-1 '<instruction>'",
+        "return_channel_note": null
+      },
+      "backlog": {
+        "reported": null,
+        "body_lines": [],
+        "pr_url": null,
+        "blocked_by": null,
+        "local_note": null,
+        "hold_reason": null,
+        "hold_set": null,
+        "since": "2026-12-12",
+        "hold_kind": null,
+        "hold_bucket": null,
+        "state": "in_flight",
+        "checked": false,
+        "title": "Synthetic task",
+        "current_role": "worker",
+        "unresolved_blocker_ids": [],
+        "report_path": null,
+        "body_excerpt": null,
+        "captain_actionable": false,
+        "hold_age_days": 0,
+        "merged": null,
+        "id": "task-1",
+        "done": null,
+        "priority": null,
+        "links": [],
+        "kind": "ship",
+        "blocked_reason": null,
+        "requires_child_metadata": true,
+        "raw": "- [ ] task-1 - Synthetic task (repo: synthetic-1) (kind: ship) (since 2026-12-12)",
+        "completion": {
+          "date": null,
+          "verb": null
+        },
+        "structured": true,
+        "order": 1,
+        "blocked_by_ids": [],
+        "hold_until": null,
+        "repo": "synthetic-1"
+      }
+    },
+    {
+      "id": "task-2",
+      "kind": "ship",
+      "harness": "codex",
+      "mode": "",
+      "yolo": "",
+      "branch": "phase1-2",
+      "project": "synthetic-2",
+      "spawn_gen": null,
+      "backend": "tmux",
+      "remote": null,
+      "paths": {
+        "meta": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/state/task-2.meta",
+          "present": true
+        },
+        "status_log": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/state/task-2.status",
+          "present": false,
+          "kind": "event_history",
+          "last_event": {
+            "state": "",
+            "note": "",
+            "raw": "",
+            "age_seconds": null
+          }
+        },
+        "worktree": {
+          "path": null,
+          "present": false
+        },
+        "home": {
+          "path": null,
+          "present": false
+        },
+        "report": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/data/task-2/report.md",
+          "present": false
+        }
+      },
+      "secondmate_projects": [],
+      "current_state": {
+        "state": "unknown",
+        "source": "none",
+        "detail": "worktree gone (torn down?)",
+        "raw": "state: unknown · source: none · worktree gone (torn down?)",
+        "observed_at": "2026-12-12T09:24:18Z",
+        "freshness": "fresh"
+      },
+      "endpoint": {
+        "target": "firstmate:fm-live-2",
+        "exists": true,
+        "agent_alive": "not_checked",
+        "status": "unknown",
+        "observed_at": "2026-12-12T09:24:18Z",
+        "freshness": "fresh"
+      },
+      "pr": {
+        "url": null,
+        "source": "absent",
+        "head": null
+      },
+      "hints": {
+        "pending_decision": false,
+        "blocked_event": false,
+        "open_decisions": [],
+        "scout_report_present": false,
+        "last_event_text": ""
+      },
+      "actions": {
+        "watch": "bin/fm-peek.sh fm-task-2",
+        "steer": "bin/fm-send.sh fm-task-2 '<instruction>'",
+        "return_channel_note": null
+      },
+      "backlog": null
+    },
+    {
+      "id": "task-3",
+      "kind": "ship",
+      "harness": "codex",
+      "mode": "",
+      "yolo": "",
+      "branch": "phase1-3",
+      "project": "synthetic-3",
+      "spawn_gen": null,
+      "backend": "tmux",
+      "remote": null,
+      "paths": {
+        "meta": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/state/task-3.meta",
+          "present": true
+        },
+        "status_log": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/state/task-3.status",
+          "present": false,
+          "kind": "event_history",
+          "last_event": {
+            "state": "",
+            "note": "",
+            "raw": "",
+            "age_seconds": null
+          }
+        },
+        "worktree": {
+          "path": null,
+          "present": false
+        },
+        "home": {
+          "path": null,
+          "present": false
+        },
+        "report": {
+          "path": "{run-worktree}/.live-validation-perf-redesign/home/data/task-3/report.md",
+          "present": false
+        }
+      },
+      "secondmate_projects": [],
+      "current_state": {
+        "state": "unknown",
+        "source": "none",
+        "detail": "worktree gone (torn down?)",
+        "raw": "state: unknown · source: none · worktree gone (torn down?)",
+        "observed_at": "2026-12-12T09:24:18Z",
+        "freshness": "fresh"
+      },
+      "endpoint": {
+        "target": "firstmate:fm-live-3",
+        "exists": true,
+        "agent_alive": "not_checked",
+        "status": "unknown",
+        "observed_at": "2026-12-12T09:24:18Z",
+        "freshness": "fresh"
+      },
+      "pr": {
+        "url": null,
+        "source": "absent",
+        "head": null
+      },
+      "hints": {
+        "pending_decision": false,
+        "blocked_event": false,
+        "open_decisions": [],
+        "scout_report_present": false,
+        "last_event_text": ""
+      },
+      "actions": {
+        "watch": "bin/fm-peek.sh fm-task-3",
+        "steer": "bin/fm-send.sh fm-task-3 '<instruction>'",
+        "return_channel_note": null
+      },
+      "backlog": null
+    }
+  ],
+  "main_inventory": {
+    "valid": true,
+    "reason": null,
+    "orphan_in_flight": [],
+    "unstructured_current_count": 0
+  },
+  "contributions": {
+    "known": 0,
+    "checked": 0,
+    "counts": {
+      "captain": 0,
+      "fleet": 0,
+      "maintainer": 0,
+      "nobody": 0
+    },
+    "unmeasured": 0,
+    "complete": true,
+    "proven_clear": true,
+    "stale_verdicts": 0,
+    "missing_verdicts": 0,
+    "unreadable_records": 0,
+    "valid_until": 900,
+    "captain": [],
+    "captain_omitted": 0
+  },
+  "scout_reports": [],
+  "secondmate_current": {
+    "registry": {
+      "present": false,
+      "available": true,
+      "complete": true,
+      "reason": null,
+      "provenance": "registered-table",
+      "path": "{run-worktree}/.live-validation-perf-redesign/home/data/secondmates.md",
+      "freshness": {
+        "status": "fresh",
+        "observed_at": "2026-12-12T09:24:18Z"
+      },
+      "records": [],
+      "input_truncated": false,
+      "records_truncated": false,
+      "reasons": [],
+      "lines_in_window": 0,
+      "records_in_window": 0
+    },
+    "records": [],
+    "total_registered": 0,
+    "total": 0,
+    "shown": 0,
+    "truncated": 0
+  },
+  "secondmate_landed": {
+    "records": [],
+    "truncated": [],
+    "unreadable": [],
+    "partial": []
+  },
+  "secondmate_guidance": {
+    "note": "For kind=secondmate, bearings selects validated structured state from that registered home; parent events and bounded terminal evidence are fallback-only supplements and never current-state authority."
+  }
+}

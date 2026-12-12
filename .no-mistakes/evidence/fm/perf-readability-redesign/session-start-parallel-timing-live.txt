@@ -1,0 +1,2 @@
+mode=serial concurrency=1 elapsed_seconds=17 rc=0
+mode=parallel concurrency=4 elapsed_seconds=8 rc=0

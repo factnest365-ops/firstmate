@@ -1,0 +1,5 @@
+ok - endpoint reads run in bounded parallel batches and still render alive and dead verdicts in record order
+ok - endpoint reads fall back to the serial inline path when batch setup fails
+ok - tmux endpoint liveness is reported per task: alive for a live window, dead for a gone one
+ok - herdr endpoint liveness is reported per task: alive, dead for exit 1, dead for any other probe status
+# targeted endpoint checks completed
